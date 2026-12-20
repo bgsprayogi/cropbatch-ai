@@ -1,0 +1,3 @@
+# Daftar rencana library utama. Belum dipasang.
+# torch, torchvision, transformers, numpy, Pillow
+# azure-storage-queue, nltk
